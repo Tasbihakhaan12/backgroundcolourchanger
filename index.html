@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Studio - Background Color Changer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">Color Studio</h1>
+                <p class="subtitle">Create stunning backgrounds instantly</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <section class="content-wrapper">
+            <!-- Color Display Card -->
+            <div class="color-display-card">
+                <div class="color-info">
+                    <h2 class="current-color-label">Current Color</h2>
+                    <p class="color-hex" id="colorHex">#1a1a1a</p>
+                </div>
+            </div>
+
+            <!-- Solid Colors Section -->
+            <section class="color-section">
+                <h3 class="section-title">Solid Colors</h3>
+                <div class="color-grid" id="solidColorsGrid">
+                    <!-- Colors will be rendered by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Gradient Colors Section -->
+            <section class="color-section">
+                <h3 class="section-title">Gradients</h3>
+                <div class="color-grid" id="gradientColorsGrid">
+                    <!-- Gradients will be rendered by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-primary" id="resetBtn">Reset to Default</button>
+                <button class="btn btn-secondary" id="randomBtn">Random Color</button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p><b>&copy; 2026 Color Studio. Designed By Tasbiha Zaman <span class="heart">♥</span> for creative minds.</b></p>
+        </footer>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
